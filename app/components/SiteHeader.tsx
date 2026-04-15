@@ -9,7 +9,7 @@ const navItems = [
 
 export function SiteHeader() {
   return (
-    <header className="sticky top-0 z-40 border-b border-(--line) bg-white/92 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-(--line) bg-[#161616]/86 backdrop-blur-md">
       <div className="page-shell flex flex-wrap items-center justify-between gap-4 py-4">
         <div className="min-w-57.5">
           <Link

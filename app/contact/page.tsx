@@ -1,7 +1,7 @@
 export default function ContactPage() {
   return (
     <div className="page-shell py-8 md:py-12">
-      <section className="surface-card p-6 md:p-9">
+      <section data-reveal="up" className="surface-card p-6 md:p-9">
         <span className="accent-chip">Contact Us</span>
         <h1 className="display-heading mt-4 text-3xl text-(--ink-0) md:text-4xl">
           Speak directly with our trading desk
@@ -13,7 +13,7 @@ export default function ContactPage() {
         </p>
 
         <div className="mt-8 grid gap-6 lg:grid-cols-[0.92fr_1.08fr]">
-          <article className="metal-panel p-5 md:p-6">
+          <article data-reveal="left" className="metal-panel p-5 md:p-6">
             <h2 className="display-heading text-2xl text-(--ink-0)">
               BK Trading Co
             </h2>
@@ -49,7 +49,7 @@ export default function ContactPage() {
             </div>
           </article>
 
-          <article className="metal-panel p-5 md:p-6">
+          <article data-reveal="right" className="metal-panel p-5 md:p-6">
             <h2 className="display-heading text-2xl text-(--ink-0)">
               What to Share for a Faster Quote
             </h2>

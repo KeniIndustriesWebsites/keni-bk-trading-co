@@ -62,7 +62,7 @@ const commitmentPoints = [
 export function HomePageContent() {
   return (
     <div className="page-shell py-8 md:py-12">
-      <section className="surface-card hero-shell overflow-hidden p-6 md:p-10">
+      <section data-reveal="up" className="surface-card hero-shell overflow-hidden p-6 md:p-10">
         <div className="grid gap-8 md:grid-cols-[1.24fr_0.76fr] md:items-start">
           <div>
             <span className="accent-chip rise-in">Karnal, Haryana | Established 2010</span>
@@ -108,7 +108,7 @@ export function HomePageContent() {
             </div>
           </div>
 
-          <aside className="metal-panel float-slow p-5 md:p-6">
+          <aside data-reveal="right" className="metal-panel float-slow p-5 md:p-6">
             <p className="accent-chip">At a Glance</p>
             <h2 className="display-heading mt-4 text-2xl text-(--ink-0)">
               Why teams choose BK Trading Co
@@ -132,7 +132,7 @@ export function HomePageContent() {
       </section>
 
       <section className="mt-8 grid gap-6 lg:grid-cols-[1.2fr_0.8fr]">
-        <article className="surface-card p-6 md:p-7">
+        <article data-reveal="left" className="surface-card p-6 md:p-7">
           <h2 className="display-heading text-2xl text-(--ink-0)">
             Product Segments We Serve
           </h2>
@@ -149,7 +149,7 @@ export function HomePageContent() {
           </ul>
         </article>
 
-        <article className="surface-card p-6 md:p-7">
+        <article data-reveal="right" className="surface-card p-6 md:p-7">
           <h2 className="display-heading text-2xl text-(--ink-0)">Industries We Support</h2>
           <p className="mt-3 text-sm leading-7 text-(--ink-1)">
             Our machinery trading services are designed for high-mix production
@@ -165,7 +165,7 @@ export function HomePageContent() {
         </article>
       </section>
 
-      <section className="surface-card mt-8 p-6 md:p-8">
+      <section data-reveal="up" className="surface-card mt-8 p-6 md:p-8">
         <div className="grid gap-7 lg:grid-cols-[1fr_1fr]">
           <article>
             <h2 className="display-heading text-2xl text-(--ink-0)">
@@ -203,7 +203,7 @@ export function HomePageContent() {
         </div>
       </section>
 
-      <section className="surface-card mt-8 p-6 md:p-8">
+      <section data-reveal="up" className="surface-card mt-8 p-6 md:p-8">
         <div className="grid gap-5 md:grid-cols-[1fr_auto] md:items-center">
           <div>
             <h2 className="display-heading text-2xl text-(--ink-0) md:text-3xl">
