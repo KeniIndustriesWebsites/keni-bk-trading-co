@@ -22,7 +22,7 @@ export function SiteHeader() {
         <Link
           href="/"
           aria-label="BK Trading Co Home"
-          className="relative h-[56px] w-[190px] overflow-hidden md:h-[70px] md:w-[250px]"
+          className="relative h-[50px] w-[70px] overflow-hidden md:h-[50px] md:w-[100px]"
         >
           <Image
             src="/bk.png"

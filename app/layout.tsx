@@ -17,9 +17,48 @@ const merriweather = Merriweather({
 });
 
 export const metadata: Metadata = {
-  title: "BK Trading Co | Die Casting and Forging Machinery Traders",
+  title: "BK Trading Co | Die Casting and Forging Machinery Traders in Haryana",
   description:
-    "BK Trading Co is a trader of die casting and forging machinery, offering sourcing support, machine selection, and after-sales coordination from Karnal, Haryana.",
+    "BK Trading Co is a die casting and forging machinery trading company based in Karnal, Haryana, offering sourcing support, machine selection, and after-sales coordination for industrial buyers.",
+  keywords: [
+    "BK Trading Co",
+    "die casting machinery trader",
+    "forging machinery trader",
+    "industrial machinery suppliers Haryana",
+    "Karnal machinery trading",
+  ],
+  applicationName: "BK Trading Co",
+  creator: "BK Trading Co",
+  publisher: "BK Trading Co",
+  category: "Industrial Machinery Trading",
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
+  openGraph: {
+    title: "BK Trading Co | Die Casting and Forging Machinery Traders",
+    description:
+      "Trusted trading partner for die casting and forging machinery with sourcing and after-sales support from Karnal, Haryana.",
+    siteName: "BK Trading Co",
+    type: "website",
+    images: [
+      {
+        url: "/bk.png",
+        width: 1562,
+        height: 1128,
+        alt: "BK Trading Co logo",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BK Trading Co | Die Casting and Forging Machinery Traders",
+    description:
+      "Industrial machinery trading partner for die casting and forging operations.",
+    images: ["/bk.png"],
+  },
+  icons: {
+    icon: [{ url: "/icon.png", type: "image/png" }],
+    shortcut: [{ url: "/icon.png", type: "image/png" }],
+    apple: [{ url: "/apple-icon.png", type: "image/png" }],
+  },
 };
 
 export default function RootLayout({
