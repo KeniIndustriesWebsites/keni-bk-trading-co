@@ -1,8 +1,19 @@
+import Image from "next/image";
+
 export function SiteFooter() {
   return (
     <footer className="mt-14 border-t border-(--line) bg-(--surface-1)">
       <div className="page-shell grid gap-6 py-9 md:grid-cols-[1.05fr_0.95fr] md:items-start">
         <div>
+          <div className="relative mb-3 h-24 w-32 overflow-hidden rounded-lg border border-(--line) bg-(--surface-2)">
+            <Image
+              src="/bk.png"
+              alt="BK Trading Co logo"
+              fill
+              sizes="128px"
+              className="object-cover object-top"
+            />
+          </div>
           <p className="display-heading text-xl font-black text-(--ink-0)">BK Trading Co</p>
           <p className="mt-2 max-w-xl text-sm leading-7 text-(--ink-1)">
             Industrial machinery trading partner for die casting and forging

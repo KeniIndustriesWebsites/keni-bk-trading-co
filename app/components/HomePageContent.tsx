@@ -178,7 +178,7 @@ export function HomePageContent() {
             <ol className="mt-4 space-y-3">
               {process.map((step, index) => (
                 <li key={step} className="metal-panel flex items-center gap-3 p-3">
-                  <span className="grid h-8 w-8 place-items-center rounded-full bg-(--ink-0) text-sm font-bold text-white">
+                  <span className="grid h-8 w-8 place-items-center rounded-full bg-(--ink-0) text-sm font-bold text-black">
                     {index + 1}
                   </span>
                   <span className="text-sm text-(--ink-1)">{step}</span>

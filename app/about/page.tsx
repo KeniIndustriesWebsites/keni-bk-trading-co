@@ -39,7 +39,7 @@ export default function AboutPage() {
             </h2>
             <ul className="mt-4 space-y-3 text-sm leading-7 text-(--ink-1)">
               {strengths.map((item) => (
-                <li key={item} className="rounded-xl bg-white px-3 py-2">
+                <li key={item} className="rounded-xl bg-(--surface-2) px-3 py-2">
                   {item}
                 </li>
               ))}
@@ -52,7 +52,7 @@ export default function AboutPage() {
             </h2>
             <ul className="mt-4 space-y-3 text-sm leading-7 text-(--ink-1)">
               {profile.map((line) => (
-                <li key={line} className="rounded-xl bg-white px-3 py-2">
+                <li key={line} className="rounded-xl bg-(--surface-2) px-3 py-2">
                   {line}
                 </li>
               ))}

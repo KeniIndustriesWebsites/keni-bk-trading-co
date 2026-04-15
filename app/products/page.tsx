@@ -53,7 +53,7 @@ export default function ProductsPage() {
             <select
               value={selectedType}
               onChange={(event) => setSelectedType(event.target.value)}
-              className="rounded-xl border border-(--line) bg-white px-3 py-2.5 font-normal text-(--ink-0) outline-none transition focus:border-(--accent)"
+              className="rounded-xl border border-(--line) bg-(--surface-2) px-3 py-2.5 font-normal text-(--ink-0) outline-none transition focus:border-(--accent)"
             >
               {productTypes.map((type) => (
                 <option key={type} value={type}>
@@ -68,7 +68,7 @@ export default function ProductsPage() {
             <select
               value={sortBy}
               onChange={(event) => setSortBy(event.target.value as SortOption)}
-              className="rounded-xl border border-(--line) bg-white px-3 py-2.5 font-normal text-(--ink-0) outline-none transition focus:border-(--accent)"
+              className="rounded-xl border border-(--line) bg-(--surface-2) px-3 py-2.5 font-normal text-(--ink-0) outline-none transition focus:border-(--accent)"
             >
               <option value="type-asc">Type: A to Z</option>
               <option value="type-desc">Type: Z to A</option>
@@ -86,7 +86,7 @@ export default function ProductsPage() {
           {visibleProducts.map((product) => (
             <article key={product.id} className="metal-panel overflow-hidden">
               {product.image ? (
-                <div className="relative h-44 w-full">
+                <div className="relative h-86 w-full md:h-104">
                   <Image
                     src={product.image}
                     alt={product.name}
@@ -98,7 +98,7 @@ export default function ProductsPage() {
                   />
                 </div>
               ) : (
-                <div className="grid h-44 place-items-center bg-(--surface-2) px-5 text-center text-sm font-semibold tracking-wide text-(--ink-1)">
+                <div className="grid h-86 place-items-center bg-(--surface-2) px-5 text-center text-sm font-semibold tracking-wide text-(--ink-1) md:h-104">
                   Image URL to be added
                 </div>
               )}
