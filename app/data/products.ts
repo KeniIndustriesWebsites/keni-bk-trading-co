@@ -107,7 +107,7 @@ export const products: ProductItem[] = [
       "Precision aluminum housing with good dimensional stability for secure wire routing and terminal protection.",
     capacity: "0.2 to 1.0 kg per piece",
     idealFor: "Electrical panels, industrial control boxes, utility equipment",
-    image: "",
+    image: "https://3.imimg.com/data3/CC/FM/MY-6855446/standard-range-enclosures-500x500.jpg",
   },
   {
     id: "DC-102",
@@ -117,7 +117,7 @@ export const products: ProductItem[] = [
       "Thermally efficient body design with fin structure to support heat dissipation and outdoor durability.",
     capacity: "0.8 to 3.5 kg per piece",
     idealFor: "Municipal lighting, highway poles, commercial lighting OEMs",
-    image: "",
+    image: "https://5.imimg.com/data5/SELLER/Default/2022/8/QF/BD/FQ/5434929/40-70w-pdc-pressure-die-casting-frame-led-street-light-fixture.png",
   },
   {
     id: "DC-103",
@@ -127,7 +127,7 @@ export const products: ProductItem[] = [
       "Zinc-based die cast part with clean surface finish, good corrosion resistance, and consistent fitment.",
     capacity: "0.1 to 0.6 kg per piece",
     idealFor: "Building hardware, furniture fittings, security systems",
-    image: "",
+    image: "https://m.media-amazon.com/images/I/617mYLMRPgL._AC_UF1000,1000_QL80_.jpg",
   },
   {
     id: "DC-104",
@@ -137,7 +137,7 @@ export const products: ProductItem[] = [
       "Lightweight cast end cover for electric motors with strong concentricity and repeatable bore alignment.",
     capacity: "0.4 to 1.8 kg per piece",
     idealFor: "Small motors, pumps, HVAC drive assemblies",
-    image: "",
+    image: "https://5.imimg.com/data5/SELLER/Default/2022/8/IH/KL/KJ/100277445/aluminium-motor-end-cover-die-casting.jpg",
   },
   {
     id: "DC-105",
@@ -147,7 +147,7 @@ export const products: ProductItem[] = [
       "Pressure-tight casting with stable wall thickness for improved fluid flow and long service life.",
     capacity: "0.7 to 4.0 kg per piece",
     idealFor: "Water pumps, oil transfer systems, agricultural pumping sets",
-    image: "",
+    image: "https://3.imimg.com/data3/IN/QV/MY-11987658/pumps-body-casings-and-impellers-500x500.jpeg",
   },
   {
     id: "DC-106",
@@ -157,7 +157,7 @@ export const products: ProductItem[] = [
       "Compact structural brackets manufactured for high-volume production with dependable thread quality.",
     capacity: "0.05 to 0.4 kg per piece",
     idealFor: "Home appliances, consumer electronics, general hardware",
-    image: "",
+    image: "https://topsbest-precision.com/wp-content/uploads/2026/02/1-3.png",
   },
   {
     id: "DC-201",
@@ -167,7 +167,7 @@ export const products: ProductItem[] = [
       "Large aluminum casting with complex internal channels and machined interfaces for drivetrain assemblies.",
     capacity: "8 to 25 kg per piece",
     idealFor: "Passenger vehicle and light commercial transmission systems",
-    image: "",
+    image: "https://investmentcastchina.com/wp-content/uploads/2023/04/Aluminum-Die-Casting-for-Transmission-Cases.jpg",
   },
   {
     id: "DC-202",
@@ -177,7 +177,7 @@ export const products: ProductItem[] = [
       "High-integrity casting for oil management sections requiring leak resistance and dimensional control.",
     capacity: "5 to 18 kg per piece",
     idealFor: "Automotive powertrain units and industrial engines",
-    image: "",
+    image: "https://www.shutterstock.com/image-photo/passenger-car-engine-new-aluminum-600nw-2530826505.jpg",
   },
   {
     id: "DC-203",
@@ -187,36 +187,6 @@ export const products: ProductItem[] = [
       "Rigid and lightweight enclosure designed for thermal performance and tight concentric tolerance.",
     capacity: "6 to 20 kg per piece",
     idealFor: "Electric vehicles, e-axle systems, high-speed traction motors",
-    image: "",
-  },
-  {
-    id: "DC-204",
-    name: "Industrial Gearbox Casing",
-    type: "Large Die Cast Products",
-    summary:
-      "Heavy wall-section casting built for load-bearing and alignment-critical gearbox applications.",
-    capacity: "10 to 35 kg per piece",
-    idealFor: "Material handling equipment, mining drives, process machinery",
-    image: "",
-  },
-  {
-    id: "DC-205",
-    name: "Compressor Body Casting",
-    type: "Large Die Cast Products",
-    summary:
-      "Large-format body with precision-machined faces for pressure stability and low vibration operation.",
-    capacity: "7 to 22 kg per piece",
-    idealFor: "Air compressors, refrigeration units, industrial pneumatic systems",
-    image: "",
-  },
-  {
-    id: "DC-206",
-    name: "High-Power Inverter Enclosure",
-    type: "Large Die Cast Products",
-    summary:
-      "Thermal and EMI-conscious enclosure with integrated fins and mounting bosses for electronics safety.",
-    capacity: "4 to 16 kg per piece",
-    idealFor: "Renewable energy systems, EV controllers, industrial automation drives",
-    image: "",
+    image: "https://www.prodiecasting.com/wp-content/uploads/2023/06/Die-Casting-Motor-Housing.jpg",
   },
 ];
