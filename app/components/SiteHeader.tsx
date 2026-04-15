@@ -19,34 +19,20 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-(--line) bg-[#161616]/86 backdrop-blur-md">
       <div className="page-shell flex items-center justify-between gap-4 py-4">
-        <div className="flex min-w-57.5 items-center gap-3">
-          <Link
-            href="/"
-            aria-label="BK Trading Co Home"
-            className="relative h-12 w-12 overflow-hidden rounded-full border border-(--line) bg-(--surface-2)"
-          >
-            <Image
-              src="/bk.png"
-              alt="BK Trading Co logo"
-              fill
-              sizes="48px"
-              className="object-cover object-top"
-              priority
-            />
-          </Link>
-
-          <div>
-            <Link
-              href="/"
-              className="display-heading text-[1.27rem] font-black text-(--ink-0)"
-            >
-              BK Trading Co
-            </Link>
-            <p className="mt-1 text-[0.69rem] uppercase tracking-[0.21em] text-(--ink-1)">
-              Traders of die casting and forging machinery
-            </p>
-          </div>
-        </div>
+        <Link
+          href="/"
+          aria-label="BK Trading Co Home"
+          className="relative h-[56px] w-[190px] overflow-hidden md:h-[70px] md:w-[250px]"
+        >
+          <Image
+            src="/bk.png"
+            alt="BK Trading Co logo"
+            fill
+            sizes="(max-width: 768px) 190px, 250px"
+            className="object-contain object-left"
+            priority
+          />
+        </Link>
 
         <button
           type="button"
