@@ -38,22 +38,42 @@ export default function ProductsPage() {
   return (
     <div className="page-shell py-8 md:py-12">
       <section className="surface-card p-6 md:p-9">
-        <span className="accent-chip">Products</span>
-        <h1 className="display-heading mt-4 text-3xl text-(--ink-0) md:text-4xl">
-          Product Portfolio for Die Casting and Forging Lines
-        </h1>
-        <p className="mt-4 max-w-3xl text-base leading-8 text-(--ink-1)">
-          Browse our machinery categories, then sort or filter by product type to
-          find the right fit for your project planning.
-        </p>
+        <span className="kicker">Machinery Catalog</span>
+        <div className="mt-4 grid gap-6 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
+          <div>
+            <h1 className="display-heading text-3xl text-(--brand) md:text-5xl">
+              Editorial Machinery Catalog
+            </h1>
+            <p className="mt-3 max-w-3xl text-base leading-8 text-(--ink-1)">
+              Curated large-machine options for high-pressure die casting lines,
+              organized by machine class and usage profile.
+            </p>
+          </div>
+          <div className="data-panel p-4 text-sm leading-7 text-(--ink-1)">
+            <p>
+              <span className="font-semibold text-(--brand)">Reference Source:</span>{" "}
+              CastForge exhibitor ecosystem + OEM technical pages
+            </p>
+            <p className="mt-2">
+              <a
+                href="https://www.messe-stuttgart.de/castforge/en/exhibition/exhibitors-products/exhibitor-index/"
+                target="_blank"
+                rel="noreferrer"
+                className="font-semibold text-(--signal) underline"
+              >
+                Open CastForge Exhibitor Index
+              </a>
+            </p>
+          </div>
+        </div>
 
-        <div className="mt-6 grid gap-4 md:grid-cols-2">
-          <label className="grid gap-2 text-sm font-semibold text-(--ink-0)">
-            Filter by Product Type
+        <div className="mt-8 grid gap-6 md:grid-cols-2">
+          <label className="grid gap-2 text-sm font-semibold text-(--brand)">
+            Machine Type Filter
             <select
               value={selectedType}
               onChange={(event) => setSelectedType(event.target.value)}
-              className="rounded-xl border border-(--line) bg-(--surface-2) px-3 py-2.5 font-normal text-(--ink-0) outline-none transition focus:border-(--accent)"
+              className="tool-input"
             >
               {productTypes.map((type) => (
                 <option key={type} value={type}>
@@ -63,12 +83,12 @@ export default function ProductsPage() {
             </select>
           </label>
 
-          <label className="grid gap-2 text-sm font-semibold text-(--ink-0)">
-            Sort Products
+          <label className="grid gap-2 text-sm font-semibold text-(--brand)">
+            Sort Order
             <select
               value={sortBy}
               onChange={(event) => setSortBy(event.target.value as SortOption)}
-              className="rounded-xl border border-(--line) bg-(--surface-2) px-3 py-2.5 font-normal text-(--ink-0) outline-none transition focus:border-(--accent)"
+              className="tool-input"
             >
               <option value="type-asc">Type: A to Z</option>
               <option value="type-desc">Type: Z to A</option>
@@ -78,15 +98,15 @@ export default function ProductsPage() {
           </label>
         </div>
 
-        <p className="mt-4 text-sm text-(--ink-1)">
-          Showing {visibleProducts.length} of {products.length} products.
+        <p className="mt-5 text-sm text-(--ink-1)">
+          Showing {visibleProducts.length} of {products.length} machines.
         </p>
 
-        <div className="mt-6 grid gap-4 md:grid-cols-2">
+        <div className="mt-6 grid gap-5 lg:grid-cols-2">
           {visibleProducts.map((product) => (
-            <article key={product.id} className="metal-panel overflow-hidden">
+            <article key={product.id} className="editorial-panel overflow-hidden">
               {product.image ? (
-                <div className="relative h-86 w-full md:h-104">
+                <div className="relative h-[20rem] w-full overflow-hidden">
                   <Image
                     src={product.image}
                     alt={product.name}
@@ -98,36 +118,41 @@ export default function ProductsPage() {
                   />
                 </div>
               ) : (
-                <div className="grid h-86 place-items-center bg-(--surface-2) px-5 text-center text-sm font-semibold tracking-wide text-(--ink-1) md:h-104">
+                <div className="grid h-[20rem] place-items-center bg-(--bg-3) px-5 text-center text-sm font-semibold tracking-wide text-(--ink-1)">
                   Image URL to be added
                 </div>
               )}
 
               <div className="space-y-3 p-5">
                 <div className="flex items-center justify-between gap-2">
-                  <p className="text-xs font-semibold uppercase tracking-[0.14em] text-(--ink-1)">
-                    {product.id}
-                  </p>
-                  <span className="rounded-full bg-(--surface-2) px-3 py-1 text-xs font-semibold text-(--ink-0)">
-                    {product.type}
-                  </span>
+                  <p className="strip-code">{product.id}</p>
+                  <span className="pill-label">{product.type}</span>
                 </div>
 
-                <h2 className="display-heading text-2xl leading-tight text-(--ink-0)">
+                <h2 className="display-heading text-2xl leading-tight text-(--brand)">
                   {product.name}
                 </h2>
 
                 <p className="text-sm leading-7 text-(--ink-1)">{product.summary}</p>
 
-                <div className="grid gap-2 text-sm text-(--ink-1)">
+                <div className="spec-grid">
                   <p>
-                    <span className="font-semibold text-(--ink-0)">Capacity:</span>{" "}
-                    {product.capacity}
+                    <strong>Clamping Force / Capacity:</strong> {product.capacity}
                   </p>
                   <p>
-                    <span className="font-semibold text-(--ink-0)">Ideal For:</span>{" "}
-                    {product.idealFor}
+                    <strong>Ideal Applications:</strong> {product.idealFor}
                   </p>
+                </div>
+
+                <div className="pt-2">
+                  <a
+                    href={product.sourceUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="link-button link-button-ghost"
+                  >
+                    {product.sourceLabel}
+                  </a>
                 </div>
               </div>
             </article>

@@ -1,8 +1,8 @@
 const strengths = [
-  "Procurement-focused guidance for die casting and forging equipment",
-  "Vendor comparison support for practical and budget-aligned decisions",
-  "Strong responsiveness for quote requests and technical requirement mapping",
-  "Supportive communication through delivery and installation planning",
+  "Large-machine procurement guidance for high-tonnage die casting lines",
+  "Reference-backed shortlisting with OEM and CastForge ecosystem inputs",
+  "Commercial and dispatch planning support with practical execution detail",
+  "Single-window communication from technical requirement to handover",
 ];
 
 const profile = [
@@ -11,7 +11,7 @@ const profile = [
   "Proprietor: Bittu Kumar",
   "Date of enterprise commencement: 01/04/2010",
   "Enterprise classification: Micro",
-  "Major activity: Services (industrial machinery trading)",
+  "Major activity: Services (large machinery trading)",
   "GSTIN: 06IHOPK5538Q1ZB",
   "UDYAM registration: UDYAM-HR-09-0013098",
 ];
@@ -19,42 +19,45 @@ const profile = [
 export default function AboutPage() {
   return (
     <div className="page-shell py-8 md:py-12">
-      <section data-reveal="up" className="surface-card p-6 md:p-9">
-        <span className="accent-chip">About BK Trading Co</span>
-        <h1 className="display-heading mt-4 text-3xl text-(--ink-0) md:text-4xl">
-          Traders of Die Casting and Forging Machinery
+      <section data-reveal="up" className="surface-card hero-shell p-6 md:p-9">
+        <div className="flex items-end justify-between gap-4">
+          <span className="kicker">About BK Trading Co</span>
+          <span className="section-index">01</span>
+        </div>
+        <h1 className="display-heading mt-4 text-3xl text-(--brand) md:text-5xl">
+          Industrial Trading Profile,
+          <br />
+          Built for Large Machinery Procurement
         </h1>
         <p className="mt-4 max-w-3xl text-base leading-8 text-(--ink-1)">
           BK Trading Co is an industrial trading enterprise based in Haryana,
-          supporting buyers with machinery selection for die casting and forging
-          operations. We are a trading company and not a manufacturing unit. Our
-          role is to simplify equipment sourcing so production teams can scale
-          confidently.
+          supporting buyers with machinery selection for high-capacity die
+          casting operations. We are a machinery trading company and not a
+          manufacturing unit.
         </p>
 
-        <div className="mt-7 grid gap-4 md:grid-cols-2">
-          <article className="metal-panel p-5">
-            <h2 className="display-heading text-2xl text-(--ink-0)">
-              What We Stand For
+        <div className="mt-7 grid gap-4 lg:grid-cols-[1.08fr_0.92fr]">
+          <article className="editorial-panel p-5">
+            <h2 className="display-heading text-2xl text-(--brand)">
+              Operating Strengths
             </h2>
             <ul className="mt-4 space-y-3 text-sm leading-7 text-(--ink-1)">
-              {strengths.map((item) => (
-                <li key={item} className="rounded-xl bg-(--surface-2) px-3 py-2">
-                  {item}
+              {strengths.map((item, index) => (
+                <li key={item} className="editorial-strip">
+                  <span className="strip-code">0{index + 1}</span>
+                  <span>{item}</span>
                 </li>
               ))}
             </ul>
           </article>
 
-          <article className="metal-panel p-5">
-            <h2 className="display-heading text-2xl text-(--ink-0)">
-              Business Profile
+          <article className="data-panel p-5">
+            <h2 className="display-heading text-2xl text-(--brand)">
+              Business Snapshot
             </h2>
             <ul className="mt-4 space-y-3 text-sm leading-7 text-(--ink-1)">
               {profile.map((line) => (
-                <li key={line} className="rounded-xl bg-(--surface-2) px-3 py-2">
-                  {line}
-                </li>
+                <li key={line}>{line}</li>
               ))}
             </ul>
           </article>
@@ -62,16 +65,22 @@ export default function AboutPage() {
       </section>
 
       <section data-reveal="up" className="surface-card mt-8 p-6 md:p-8">
-        <h2 className="display-heading text-2xl text-(--ink-0) md:text-3xl">
-          Address and Service Region
-        </h2>
+        <div className="flex items-end justify-between gap-4">
+          <h2 className="display-heading text-2xl text-(--brand) md:text-3xl">
+            Service Region and Sourcing Philosophy
+          </h2>
+          <span className="section-index">02</span>
+        </div>
         <p className="mt-4 text-sm leading-7 text-(--ink-1)">
           Principal place of business: Building No. 337, Bhola Khalsa, Ward
-          No-4, Dhand, Karnal, Haryana, PIN 132157.
+          No-4, Dhand, Karnal, Haryana, PIN 132157. We support industrial buyers
+          across Haryana and nearby manufacturing belts, aligned to project scale
+          and commissioning timeline.
         </p>
-        <p className="mt-2 text-sm leading-7 text-(--ink-1)">
-          We work with industrial buyers across Haryana and nearby manufacturing
-          belts, extending support based on project requirements.
+        <div className="grid-rule mt-5" />
+        <p className="mt-4 text-sm leading-7 text-(--ink-1)">
+          Reference discovery platform: CastForge exhibitor directory and related
+          OEM technical pages for large machine benchmarking.
         </p>
       </section>
     </div>

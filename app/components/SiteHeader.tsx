@@ -7,9 +7,9 @@ import { usePathname } from "next/navigation";
 
 const navItems = [
   { href: "/", label: "Home" },
-  { href: "/products", label: "Products" },
+  { href: "/products", label: "Machinery Catalog" },
   { href: "/about", label: "About Us" },
-  { href: "/contact", label: "Contact Us" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export function SiteHeader() {
@@ -17,29 +17,37 @@ export function SiteHeader() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-(--line) bg-[#161616]/86 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-(--line) bg-[#fbfaee]/88 backdrop-blur-sm">
       <div className="page-shell flex items-center justify-between gap-4 py-4">
-        <Link
-          href="/"
-          aria-label="BK Trading Co Home"
-          className="relative h-[50px] w-[70px] overflow-hidden md:h-[50px] md:w-[100px]"
-        >
-          <Image
-            src="/bk.png"
-            alt="BK Trading Co logo"
-            fill
-            sizes="(max-width: 768px) 190px, 250px"
-            className="object-contain object-left"
-            priority
-          />
-        </Link>
+        <div className="grid items-center gap-2 sm:grid-cols-[74px_1fr]">
+          <Link
+            href="/"
+            aria-label="BK Trading Co Home"
+            className="relative h-[52px] w-[74px] overflow-hidden"
+          >
+            <Image
+              src="/bk.png"
+              alt="BK Trading Co logo"
+              fill
+              sizes="74px"
+              className="object-contain object-left"
+              priority
+            />
+          </Link>
+          <div>
+            <p className="display-heading text-xl font-bold text-(--brand)">BK Trading Co</p>
+            <p className="mt-0.5 text-[0.68rem] uppercase tracking-[0.2em] text-(--ink-1)">
+              Large die casting machinery trading
+            </p>
+          </div>
+        </div>
 
         <button
           type="button"
           aria-expanded={isMenuOpen}
           aria-label="Toggle navigation menu"
           onClick={() => setIsMenuOpen((open) => !open)}
-          className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-(--line) bg-(--surface-2) text-(--ink-0) transition hover:border-(--accent) md:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center border border-(--line) bg-(--bg-2) text-(--brand) md:hidden"
         >
           {isMenuOpen ? (
             <svg
@@ -71,16 +79,16 @@ export function SiteHeader() {
           )}
         </button>
 
-        <nav className="hidden flex-wrap items-center gap-2.5 md:flex">
+        <nav className="hidden flex-wrap items-center gap-2 md:flex">
           {navItems.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className={`rounded-full border px-4 py-2 text-sm font-semibold transition ${
+              className={`border px-4 py-2 text-xs font-semibold uppercase tracking-[0.08em] transition ${
                 pathname === item.href ||
                 (item.href !== "/" && pathname.startsWith(item.href))
-                  ? "border-(--accent) bg-(--accent) text-[#351000]"
-                  : "border-(--line) bg-(--surface-2) text-(--ink-0) hover:-translate-y-0.5 hover:border-(--accent) hover:text-(--accent)"
+                  ? "border-(--brand) bg-(--brand) text-white"
+                  : "border-(--line) bg-(--bg-2) text-(--brand) hover:border-(--signal) hover:text-(--signal)"
               }`}
             >
               {item.label}
@@ -100,11 +108,11 @@ export function SiteHeader() {
               key={item.href}
               href={item.href}
               onClick={() => setIsMenuOpen(false)}
-              className={`rounded-xl border px-4 py-2.5 text-sm font-semibold transition ${
+              className={`border px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.08em] transition ${
                 pathname === item.href ||
                 (item.href !== "/" && pathname.startsWith(item.href))
-                  ? "border-(--accent) bg-(--accent) text-[#351000]"
-                  : "border-(--line) bg-(--surface-2) text-(--ink-0) hover:border-(--accent) hover:text-(--accent)"
+                  ? "border-(--brand) bg-(--brand) text-white"
+                  : "border-(--line) bg-(--bg-2) text-(--brand) hover:border-(--signal) hover:text-(--signal)"
               }`}
             >
               {item.label}

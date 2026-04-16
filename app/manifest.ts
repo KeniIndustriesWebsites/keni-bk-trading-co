@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "BK Trading Co",
     short_name: "BK Trading Co",
     description:
-      "BK Trading Co is a die casting and forging machinery trading company based in Karnal, Haryana.",
+      "BK Trading Co is a large die casting machinery trading company based in Karnal, Haryana.",
     start_url: "/",
     display: "standalone",
     background_color: "#131313",

@@ -6,187 +6,121 @@ export type ProductItem = {
   capacity: string;
   idealFor: string;
   image: string;
+  sourceUrl: string;
+  sourceLabel: string;
 };
 
 export const products: ProductItem[] = [
   {
-    id: "P-101",
-    name: "Cold Chamber Die Casting Machine",
-    type: "Die Casting Machinery",
+    id: "M-101",
+    name: "Buhler Carat Two-Platen Machine",
+    type: "Ultra-large HPDC Machines",
     summary:
-      "High-pressure system for aluminum and magnesium components with stable shot control.",
-    capacity: "250 to 900 ton locking force",
-    idealFor: "Automotive housings, pump bodies, structural castings",
-    image: "https://www.tbc-diecast.com/UserFiles/skind/S01.jpg",
+      "Two-platen die casting system built for large structural castings and megacasting workflows.",
+    capacity: "10,500 to 92,000 kN locking force",
+    idealFor: "EV structural castings, battery enclosures, and large chassis components",
+    image:
+      "https://dam.buhlergroup.com/rendition/6001b1f58d6e411f8562ef47d88d7392/-FJPG-TwebHeader_1x1-S1024x1024",
+    sourceUrl:
+      "https://www.buhlergroup.com/content/buhlergroup/global/en/products/carat_die-castingmachine.html",
+    sourceLabel: "Buhler Carat product page",
   },
   {
-    id: "P-102",
-    name: "Hot Chamber Die Casting Machine",
-    type: "Die Casting Machinery",
+    id: "M-102",
+    name: "Buhler Evolution Cold Chamber Machine",
+    type: "High-Performance HPDC Machines",
     summary:
-      "Efficient chamber design suited for zinc-based alloys and high cycle-rate applications.",
-    capacity: "80 to 220 ton locking force",
-    idealFor: "Consumer hardware, fittings, precision small parts",
-    image: "https://www.sksdiecasting.com/uploads/images/__Gallery/Hot-Chamber-Die-Casting/Hot%20Chamber%20Die%20Casting%20Machine.JPG",
+      "Cold chamber platform focused on repeatable shot control and high productivity in aluminum and magnesium casting.",
+    capacity: "2,600 to 9,000 kN locking force",
+    idealFor: "Automotive powertrain and e-mobility cast parts",
+    image:
+      "https://dam.buhlergroup.com/rendition/752abf50d3fc4511bc2ce0999dbe27c6/-FJPG-TwebHeader_1x1-S1024x1024",
+    sourceUrl:
+      "https://www.buhlergroup.com/content/buhlergroup/global/en/products/evolution_die-castingmachineevolution.html",
+    sourceLabel: "Buhler Evolution product page",
   },
   {
-    id: "P-103",
-    name: "Gravity Die Casting Unit",
-    type: "Die Casting Machinery",
+    id: "M-103",
+    name: "YIZUMI HII-S 1000-9000T",
+    type: "Ultra-large HPDC Machines",
     summary:
-      "Controlled gravity-fed casting setup designed for repeatable quality and low turbulence fill.",
-    capacity: "Single and twin station variants",
-    idealFor: "Non-ferrous industrial components and medium batch production",
-    image: "https://hydroteckengineering.com/assets/img/products/gdc/gdc2.webp",
+      "High-end cold chamber machine series designed for large tonnage aluminum die casting with stable cycle behavior.",
+    capacity: "1,000 to 9,000 ton locking force",
+    idealFor: "Large structural castings and high-output automotive lines",
+    image:
+      "https://www.yizumi.com/uploads/2025-04-29/34f04912-77ca-4176-9108-9878fa14e9921745906913571.png",
+    sourceUrl:
+      "https://www.yizumi.com/en/dcs/hii-s-series-high-end-cold-chamber-die-casting-machine-1000-9000t",
+    sourceLabel: "YIZUMI HII-S product page",
   },
   {
-    id: "P-201",
-    name: "Hydraulic Forging Press",
-    type: "Forging Machinery",
+    id: "M-104",
+    name: "YIZUMI LEAP Ultra-large 6000-9000T",
+    type: "Mega-Casting Platforms",
     summary:
-      "Heavy-duty hydraulic press for close-die forging tasks with adjustable pressure profiles.",
-    capacity: "400 to 2000 ton pressing force",
-    idealFor: "Flanges, shafts, forged blanks, and industrial fittings",
-    image: "https://images.squarespace-cdn.com/content/v1/56ca7747f850827f40a6a5fd/1485535354565-FCWVHZDEUO5CI7DYB241/image-asset.jpeg",
+      "Ultra-large die casting platform for integrated large-part manufacturing and EV megacasting projects.",
+    capacity: "6,000 to 9,000 ton locking force",
+    idealFor: "Single-piece giga or mega castings and EV body structure programs",
+    image:
+      "https://www.yizumi.com/uploads/2023-06-05/d58e81d3-4969-46b7-801e-b4f2736113071685956662265.png",
+    sourceUrl:
+      "https://www.yizumi.com/en/dcs/leap-series-ultra-large-die-casting-machine",
+    sourceLabel: "YIZUMI LEAP ultra-large page",
   },
   {
-    id: "P-202",
-    name: "Mechanical Power Press",
-    type: "Forging Machinery",
+    id: "M-105",
+    name: "Shibaura DC-CS Series",
+    type: "Ultra-large HPDC Machines",
     summary:
-      "Robust frame and crank mechanism for high-speed repetitive forming applications.",
-    capacity: "30 to 300 ton range",
-    idealFor: "Trim, blanking, and repeat stroke forging operations",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7wvW4IyltkBZ3Ot4To6qDQ19SkVbOWpDiLQ&s",
+      "Large-sized cold chamber lineup engineered for high-rigidity die locking and automotive-scale castings.",
+    capacity: "9,800 to 34,300 kN (1000 to 3500 ton)",
+    idealFor: "Large automotive components and high-rigidity production programs",
+    image:
+      "https://www.shibaura-machine.co.jp/images/smjp/jp/product/diecast/lineup/c-063-01.jpg",
+    sourceUrl:
+      "https://www.shibaura-machine.co.jp/en/product/diecast/lineup/dccs.html",
+    sourceLabel: "Shibaura DC-CS series page",
   },
   {
-    id: "P-301",
-    name: "Induction Billet Heater",
-    type: "Heating and Melting",
+    id: "M-106",
+    name: "Shibaura DC1300R-E (DC-R Large Series)",
+    type: "Large Electric Clamping Machines",
     summary:
-      "Energy-efficient induction system for billet and slug pre-heating before forging or casting.",
-    capacity: "20 to 450 kg/hr, alloy dependent",
-    idealFor: "Forge shops and die casting pre-process lines",
-    image: "https://www.electrotherment.com/public/Products/14_34.jpg",
+      "Large die casting machine with electric mold clamping for faster cycle response and stable clamping control.",
+    capacity: "13,000 kN class",
+    idealFor: "High-cycle lines requiring precise mold clamping and consistent shot execution",
+    image:
+      "https://www.shibaura-machine.co.jp/images/smjp/jp/news/press/2021/031A2014-800.png",
+    sourceUrl:
+      "https://www.shibaura-machine.co.jp/en/product/diecast/lineup/dcre_large.html",
+    sourceLabel: "Shibaura DC-R large series page",
   },
   {
-    id: "P-302",
-    name: "Holding and Melting Furnace",
-    type: "Heating and Melting",
+    id: "M-107",
+    name: "Shibaura DC800J-MS (DC-J Series)",
+    type: "High-Speed HPDC Machines",
     summary:
-      "Compact thermal unit for stable alloy holding temperatures during continuous casting cycles.",
-    capacity: "500 to 1500 kg bath capacity",
-    idealFor: "Aluminum and zinc die casting support",
-    image: "https://www.secowarwick.com/wp-content/uploads/2015/08/SECOWARWICK-Allied-Commissions-Two-60-Metric-Ton-Melting-and-Holding-Furnaces.jpg",
+      "High-speed cold chamber machine series balancing repeatability, speed, and production convenience.",
+    capacity: "8,000 kN (816 ton) class",
+    idealFor: "High-cycle production with controlled injection speed profiles",
+    image:
+      "https://www.shibaura-machine.co.jp/images/smjp/jp/product/diecast/lineup/c-062-03.jpg",
+    sourceUrl:
+      "https://www.shibaura-machine.co.jp/en/product/diecast/lineup/dcj.html",
+    sourceLabel: "Shibaura DC-J series page",
   },
   {
-    id: "P-401",
-    name: "Robotic Ladling and Spray Cell",
-    type: "Automation and Auxiliary",
+    id: "M-108",
+    name: "FRECH K-Series Cold Chamber Machines",
+    type: "High-Performance HPDC Machines",
     summary:
-      "Automation package for consistent ladling, die lubrication, and safer casting cycles.",
-    capacity: "Custom cell integration",
-    idealFor: "Semi-auto and fully automated die casting lines",
-    image: "https://www.asddayton.com/wp-content/uploads/2023/09/135KG-LADLE-PressSML.png",
-  },
-  {
-    id: "P-402",
-    name: "Hydraulic Trim Press",
-    type: "Automation and Auxiliary",
-    summary:
-      "Post-casting trimming system to remove gates and flash with repeatable force control.",
-    capacity: "20 to 200 ton trimming force",
-    idealFor: "Clean finishing of cast components",
-    image: "https://5.imimg.com/data5/RM/MA/MY-379605/trimming-press.jpg",
-  },
-  {
-    id: "DC-101",
-    name: "Electrical Junction Box Housing",
-    type: "Common Die Cast Products",
-    summary:
-      "Precision aluminum housing with good dimensional stability for secure wire routing and terminal protection.",
-    capacity: "0.2 to 1.0 kg per piece",
-    idealFor: "Electrical panels, industrial control boxes, utility equipment",
-    image: "https://3.imimg.com/data3/CC/FM/MY-6855446/standard-range-enclosures-500x500.jpg",
-  },
-  {
-    id: "DC-102",
-    name: "LED Street Light Housing",
-    type: "Common Die Cast Products",
-    summary:
-      "Thermally efficient body design with fin structure to support heat dissipation and outdoor durability.",
-    capacity: "0.8 to 3.5 kg per piece",
-    idealFor: "Municipal lighting, highway poles, commercial lighting OEMs",
-    image: "https://5.imimg.com/data5/SELLER/Default/2022/8/QF/BD/FQ/5434929/40-70w-pdc-pressure-die-casting-frame-led-street-light-fixture.png",
-  },
-  {
-    id: "DC-103",
-    name: "Door Handle and Lock Body",
-    type: "Common Die Cast Products",
-    summary:
-      "Zinc-based die cast part with clean surface finish, good corrosion resistance, and consistent fitment.",
-    capacity: "0.1 to 0.6 kg per piece",
-    idealFor: "Building hardware, furniture fittings, security systems",
-    image: "https://m.media-amazon.com/images/I/617mYLMRPgL._AC_UF1000,1000_QL80_.jpg",
-  },
-  {
-    id: "DC-104",
-    name: "Motor End Cover",
-    type: "Common Die Cast Products",
-    summary:
-      "Lightweight cast end cover for electric motors with strong concentricity and repeatable bore alignment.",
-    capacity: "0.4 to 1.8 kg per piece",
-    idealFor: "Small motors, pumps, HVAC drive assemblies",
-    image: "https://5.imimg.com/data5/SELLER/Default/2022/8/IH/KL/KJ/100277445/aluminium-motor-end-cover-die-casting.jpg",
-  },
-  {
-    id: "DC-105",
-    name: "Pump Body / Impeller Casing",
-    type: "Common Die Cast Products",
-    summary:
-      "Pressure-tight casting with stable wall thickness for improved fluid flow and long service life.",
-    capacity: "0.7 to 4.0 kg per piece",
-    idealFor: "Water pumps, oil transfer systems, agricultural pumping sets",
-    image: "https://3.imimg.com/data3/IN/QV/MY-11987658/pumps-body-casings-and-impellers-500x500.jpeg",
-  },
-  {
-    id: "DC-106",
-    name: "Appliance Bracket and Mount",
-    type: "Common Die Cast Products",
-    summary:
-      "Compact structural brackets manufactured for high-volume production with dependable thread quality.",
-    capacity: "0.05 to 0.4 kg per piece",
-    idealFor: "Home appliances, consumer electronics, general hardware",
-    image: "https://topsbest-precision.com/wp-content/uploads/2026/02/1-3.png",
-  },
-  {
-    id: "DC-201",
-    name: "Automotive Transmission Case",
-    type: "Large Die Cast Products",
-    summary:
-      "Large aluminum casting with complex internal channels and machined interfaces for drivetrain assemblies.",
-    capacity: "8 to 25 kg per piece",
-    idealFor: "Passenger vehicle and light commercial transmission systems",
-    image: "https://investmentcastchina.com/wp-content/uploads/2023/04/Aluminum-Die-Casting-for-Transmission-Cases.jpg",
-  },
-  {
-    id: "DC-202",
-    name: "Engine Oil Sump / Crankcase",
-    type: "Large Die Cast Products",
-    summary:
-      "High-integrity casting for oil management sections requiring leak resistance and dimensional control.",
-    capacity: "5 to 18 kg per piece",
-    idealFor: "Automotive powertrain units and industrial engines",
-    image: "https://www.shutterstock.com/image-photo/passenger-car-engine-new-aluminum-600nw-2530826505.jpg",
-  },
-  {
-    id: "DC-203",
-    name: "EV Motor Housing",
-    type: "Large Die Cast Products",
-    summary:
-      "Rigid and lightweight enclosure designed for thermal performance and tight concentric tolerance.",
-    capacity: "6 to 20 kg per piece",
-    idealFor: "Electric vehicles, e-axle systems, high-speed traction motors",
-    image: "https://www.prodiecasting.com/wp-content/uploads/2023/06/Die-Casting-Motor-Housing.jpg",
+      "Cold chamber portfolio designed for robust operation, modular maintenance access, and long-term production reliability.",
+    capacity: "3,800 to 48,000 kN clamping force range",
+    idealFor: "Aluminum and magnesium die casting lines needing scalable machine platforms",
+    image:
+      "https://www.frech.com/files/Bilder/Maschinen/Kaltkammer/25086_FRE_Auswahlkachel_Kaltkammer.webp",
+    sourceUrl:
+      "https://www.frech.com/en/cold-chamber.html",
+    sourceLabel: "FRECH cold chamber page",
   },
 ];
