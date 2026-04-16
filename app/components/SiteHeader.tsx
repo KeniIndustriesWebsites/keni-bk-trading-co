@@ -17,7 +17,7 @@ export function SiteHeader() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-(--line) bg-[#fbfaee]/88 backdrop-blur-sm">
+    <header className="sticky top-0 z-40 border-b border-(--line) bg-(--bg-0)/88 backdrop-blur-sm">
       <div className="page-shell flex items-center justify-between gap-4 py-4">
         <Link
           href="/"
@@ -39,7 +39,7 @@ export function SiteHeader() {
           aria-expanded={isMenuOpen}
           aria-label="Toggle navigation menu"
           onClick={() => setIsMenuOpen((open) => !open)}
-          className="inline-flex h-10 w-10 items-center justify-center border border-(--line) bg-(--bg-2) text-(--brand) md:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-(--line) bg-(--bg-2) text-(--brand) md:hidden"
         >
           {isMenuOpen ? (
             <svg
@@ -76,7 +76,7 @@ export function SiteHeader() {
             <Link
               key={item.href}
               href={item.href}
-              className={`border px-4 py-2 text-xs font-semibold uppercase tracking-[0.08em] transition ${
+              className={`rounded-full border px-4 py-2 text-xs font-semibold uppercase tracking-[0.08em] transition ${
                 pathname === item.href ||
                 (item.href !== "/" && pathname.startsWith(item.href))
                   ? "border-(--brand) bg-(--brand) text-white"
@@ -100,7 +100,7 @@ export function SiteHeader() {
               key={item.href}
               href={item.href}
               onClick={() => setIsMenuOpen(false)}
-              className={`border px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.08em] transition ${
+              className={`rounded-full border px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.08em] transition ${
                 pathname === item.href ||
                 (item.href !== "/" && pathname.startsWith(item.href))
                   ? "border-(--brand) bg-(--brand) text-white"
