@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useMemo, useState } from "react";
 import { products } from "../data/products";
 
@@ -51,18 +52,8 @@ export default function ProductsPage() {
           </div>
           <div className="data-panel p-4 text-sm leading-7 text-(--ink-1)">
             <p>
-              <span className="font-semibold text-(--brand)">Reference Source:</span>{" "}
-              CastForge exhibitor ecosystem + OEM technical pages
-            </p>
-            <p className="mt-2">
-              <a
-                href="https://www.messe-stuttgart.de/castforge/en/exhibition/exhibitors-products/exhibitor-index/"
-                target="_blank"
-                rel="noreferrer"
-                className="font-semibold text-(--signal) underline"
-              >
-                Open CastForge Exhibitor Index
-              </a>
+              <span className="font-semibold text-(--brand)">Catalog Note:</span> External
+              source URLs have been removed from this website view.
             </p>
           </div>
         </div>
@@ -144,15 +135,10 @@ export default function ProductsPage() {
                   </p>
                 </div>
 
-                <div className="pt-2">
-                  <a
-                    href={product.sourceUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="link-button link-button-ghost"
-                  >
-                    {product.sourceLabel}
-                  </a>
+                <div className="flex flex-wrap gap-3 pt-2">
+                  <Link href="/contact" className="link-button link-button-primary">
+                    Get Quote
+                  </Link>
                 </div>
               </div>
             </article>
