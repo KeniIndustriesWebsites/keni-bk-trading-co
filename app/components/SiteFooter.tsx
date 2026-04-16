@@ -6,7 +6,7 @@ export function SiteFooter() {
       <div className="grid-rule" />
       <div className="page-shell grid gap-7 py-9 md:grid-cols-[1.06fr_0.94fr] md:items-start">
         <div>
-          <div className="relative mb-3 h-20 w-28 overflow-hidden bg-(--bg-2)">
+          <div className="relative mb-3 h-20 w-28 overflow-hidden rounded-2xl bg-(--bg-2)">
             <Image
               src="/bk.png"
               alt="BK Trading Co logo"
