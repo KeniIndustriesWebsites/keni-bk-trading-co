@@ -8,8 +8,8 @@ export default function manifest(): MetadataRoute.Manifest {
       "BK Trading Co is a large die casting machinery trading company based in Karnal, Haryana.",
     start_url: "/",
     display: "standalone",
-    background_color: "#131313",
-    theme_color: "#131313",
+    background_color: "#f3f6ff",
+    theme_color: "#1f3a8a",
     icons: [
       {
         src: "/icon.png",
