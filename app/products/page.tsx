@@ -5,11 +5,16 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { products } from "../data/products";
 
-type SortOption = "type-asc" | "type-desc" | "name-asc" | "name-desc";
+type SortOption =
+  | "catalog"
+  | "type-asc"
+  | "type-desc"
+  | "name-asc"
+  | "name-desc";
 
 export default function ProductsPage() {
   const [selectedType, setSelectedType] = useState("All");
-  const [sortBy, setSortBy] = useState<SortOption>("type-asc");
+  const [sortBy, setSortBy] = useState<SortOption>("catalog");
 
   const productTypes = useMemo(
     () => ["All", ...new Set(products.map((product) => product.type))],
@@ -21,6 +26,10 @@ export default function ProductsPage() {
       selectedType === "All"
         ? products
         : products.filter((product) => product.type === selectedType);
+
+    if (sortBy === "catalog") {
+      return filteredProducts;
+    }
 
     return [...filteredProducts].sort((a, b) => {
       if (sortBy === "type-asc") {
@@ -81,6 +90,7 @@ export default function ProductsPage() {
               onChange={(event) => setSortBy(event.target.value as SortOption)}
               className="tool-input"
             >
+              <option value="catalog">Catalog Order</option>
               <option value="type-asc">Type: A to Z</option>
               <option value="type-desc">Type: Z to A</option>
               <option value="name-asc">Name: A to Z</option>
